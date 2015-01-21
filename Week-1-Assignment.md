@@ -9,7 +9,7 @@
    * Try a walk in 3D, for example: [http://en.wikipedia.org/wiki/Quantum_Cloud](http://en.wikipedia.org/wiki/Quantum_Cloud).
    * Use the random walker as a template to simulate some real-world "natural" motion. Can you develop a set of rules for simulating that behavior?  Ideas: nervous fly, hopping bunny, slithering snake, etc.  Consider the challenge of using minimal visual design, i.e. black and white primitive shapes.  Can you give your "being" a personality?  Can it express emotions -- happiness, sadness, fear?  
 
-2. Apply the rules of motion to another medium: sound, color...
+2. Apply the rules of motion to another medium of expression: sound, color, number, scale...
 
 3. There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
 
