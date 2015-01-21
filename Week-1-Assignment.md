@@ -1,0 +1,27 @@
+## Ideas / Suggestions
+
+1. Develop a program that experiments with motion. You should feel free to design your own assignment.  If you are stuck for an idea here are some suggestions. 
+ 
+   * Create a random walker with dynamic probabilities.  For example, can you give it a 50% chance of moving in the direction of the mouse?
+   * Gaussian random walk is defined as one in which the step size (how far the object moves in a given direction) is generated with a normal distribution.  Implement this variation of our random walk.
+   * Try implementing a [self-avoiding walk](http://en.wikipedia.org/wiki/Self-avoiding_walk).
+   * Try implement the random walk known as [a Levy Flight](http://en.wikipedia.org/wiki/L%C3%A9vy_flight).
+   * Try a walk in 3D, for example: [http://en.wikipedia.org/wiki/Quantum_Cloud](http://en.wikipedia.org/wiki/Quantum_Cloud).
+   * Use the random walker as a template to simulate some real-world "natural" motion. Can you develop a set of rules for simulating that behavior?  Ideas: nervous fly, hopping bunny, slithering snake, etc.  Consider the challenge of using minimal visual design, i.e. black and white primitive shapes.  Can you give your "being" a personality?  Can it express emotions -- happiness, sadness, fear?  
+
+2. Apply the rules of motion to another medium: sound, color...
+
+3. There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
+
+### Directions
+   * Document your work on the web and link to it below.  
+   * Add a <b>copy</b> of your work to our shared Google Drive folder.
+   * Post by 9AM on Monday morning, Feb 2nd.  I will go through and select 3-5 assignments to review in class.
+
+## Contribute at least 1 question to help direct what we discuss in class [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
+
+   * <b>Name Optional</b> Question...
+
+## Post your work
+   * [Name](http://your-link-here.com)
+
