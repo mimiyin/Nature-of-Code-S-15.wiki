@@ -1,7 +1,6 @@
 ## Ideas / Suggestions
 
 1. Develop a program that experiments with motion.
- 
    * Create a random walker with dynamic probabilities.  For example, can you give it a 50% chance of moving in the direction of the mouse?
    * Gaussian random walk is defined as one in which the step size (how far the object moves in a given direction) is generated with a normal distribution.  Implement this variation of our random walk.
    * Try implementing a [self-avoiding walk](http://en.wikipedia.org/wiki/Self-avoiding_walk).
@@ -11,6 +10,10 @@
    * Use the random walker as a template to simulate some real-world "natural" motion. Can you develop a set of rules for simulating that behavior?  Ideas: nervous fly, hopping bunny, slithering snake, etc.  Consider the challenge of using minimal visual design, i.e. black and white primitive shapes.  Can you give your "being" a personality?  Can it express emotions -- happiness, sadness, fear?  
 
 2. Apply the rules of motion to another medium of expression: sound, color, number, scale...
+   * Walk through RGB or HSB space (as opposed to XYZ)
+   * Walk through Pan, Amplitude, Pitch (as opposed to XYZ)
+   * Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
+   * Create a constantly morphing creature shape using createShape() or curve() or bezier(). Play with how you change the number of vertices, anchor points. Make use of vector math to change the length and angle of the segments of the shape.
 
 3. There are also more exercises in [The Nature of Code Introduction](http://natureofcode.com/book/introduction/).
 
