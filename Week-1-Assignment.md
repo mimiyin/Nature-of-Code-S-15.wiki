@@ -1,5 +1,8 @@
-## Ideas / Suggestions
+## Review + Preview
+   * Videos + Book Chapters + Examples for Week 1
+   * Videos + Book Chapters, Examples for Week 2
 
+## Ideas / Suggestions
 1. Develop a program that experiments with motion.
    * Create a random walker with dynamic probabilities.  For example, can you give it a 50% chance of moving in the direction of the mouse?
    * Gaussian random walk is defined as one in which the step size (how far the object moves in a given direction) is generated with a normal distribution.  Implement this variation of our random walk.
