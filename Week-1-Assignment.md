@@ -1,5 +1,5 @@
 ## Review + Preview
-   * Videos + Book Chapters + Examples for Week 1
+   * Videos + Book Chapters, Examples for Week 1
    * Videos + Book Chapters, Examples for Week 2
 
 ## Ideas / Suggestions
