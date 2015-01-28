@@ -31,7 +31,8 @@
 ### Contribute at least 1 question to help direct what we discuss in class [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
 
    * <b>Name Optional</b> Question...
-     <b>Joseph Mango</b> how do I pass the randomGaussian() / standard deviation into a looped array without the ARRAY GOING OUT OF BOUNDS? Basically use the data to effect the array.
+   
+   * <b>Joseph Mango</b> how do I pass the randomGaussian() / standard deviation into a looped array without the ARRAY GOING OUT OF BOUNDS? Basically use the data to effect the array.
 
 ### Post your work
    * [Name](http://your-link-here.com)
