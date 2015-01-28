@@ -1,6 +1,9 @@
 ## Review + Preview
    * Videos + Book Chapters, Examples for Week 1
+      * Brain teaser for Week 1: Can you think of 3 different ways to use noise() or randomGaussian() to affect the movement of the Random Walker?
    * Videos + Book Chapters, Examples for Week 2
+      * Brain teaser for Week 2: Take one of the <b>motion101_acceleration</b> examples in the chp1_vectors, can you draw a vector diagram that represents all of the vector math that’s happening in 1 frame of animation ?
+
 
 ## Ideas / Suggestions
 1. Develop a program that experiments with motion.
@@ -23,7 +26,7 @@
 ### Directions
    * Document your work on the web and link to it below.  
    * Add a <b>copy</b> of your work to our shared Google Drive folder.
-   * Post by 9AM on Monday morning, Feb 2nd.  I will go through and select 3-5 assignments to review in class.
+   * Post by <b>10AM on Monday morning, Feb 2nd</b>.  I will go through and select 3-5 assignments to review in class.
 
 ### Contribute at least 1 question to help direct what we discuss in class [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
 
