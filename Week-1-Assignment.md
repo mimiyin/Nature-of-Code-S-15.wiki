@@ -33,8 +33,8 @@
    * <b>Joseph Mango</b> how do I pass the randomGaussian() / standard deviation into a looped array without the ARRAY GOING OUT OF BOUNDS? Basically use the data to effect the array.
    * <b>Brett Stiller</b> I'm having trouble making instances of the same class aware of each other. ie my walker avoids itself. I want it to also avoid the other walkers.
    * <b>Nick</b> I'm struggling to understand the some of the logic in the self-avoiding walk example. I've printlined "ok" the lines right before and right after while(!ok) and the program enters the while loop if ok = false when it was initialized as false. Does while(!ok) not actually mean, while ok is different from what it just was? Does while(!ok) mean while ok is false? Via printline I've found that we only exit the while loop if have to evaluate "else" in the if/else statement in lines53-60.
+   * <b>Cici Liu</b>I hava a question about 2D noise.I can understand 1D noise. For example, if there is the code"float xloc = map(noise(x),0,1,0,width);", I could know the noise(x) should be a float number between 0~1. But if there is a 2D noise, the code should be like "float xloc = map(noise(x,y),0,1,0,width);". So, here, how many value the noise(x,y) generate? The answer is one value. So, what the calculation process inside here? 
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
    * [Name](http://your-link-here.com)
-
