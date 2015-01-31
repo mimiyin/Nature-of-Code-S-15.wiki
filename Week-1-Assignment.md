@@ -33,6 +33,8 @@
    * <b>Joseph Mango</b> how do I pass the randomGaussian() / standard deviation into a looped array without the ARRAY GOING OUT OF BOUNDS? Basically use the data to effect the array.
    * <b>Brett Stiller</b> I'm having trouble making instances of the same class aware of each other. ie my walker avoids itself. I want it to also avoid the other walkers.
    * <b>Nick</b> In general, I'm not sure I understand how the 2D boolean array in the self-avoiding walk example is being used. It's lines 53-60 that I'm struggling with. I can see that this is where we're checking to see if the new coordinate is valid - but what I don't understand is how the code means what it means. Why are we incrementing helpme regardless of the if, else statement right above it? Also, why do we stop the program when helpme is > 1000 when any given move's constraints are limited to 4 candidates? I just don't understand the logic. I will keep working on it -- but for now this is where I'm stuck.
+
+Other things, I've printlined "ok" the lines right before and right after while(!ok) and the program enters the while loop if ok = false when it was initialized as false. Does while(!ok) not actually mean, while ok is different from what it just was? Does while(!ok) mean while ok is false?
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
