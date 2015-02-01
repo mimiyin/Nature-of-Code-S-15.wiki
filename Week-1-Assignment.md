@@ -37,19 +37,19 @@
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
-   * AV Sehyun Kim:[Link](http://kimsehyun.kr/#NOC_W01)
+   * AV Sehyun Kim: [Link](http://kimsehyun.kr/#NOC_W01)
    * Chrisanthy Surya: [Link](http://alilsegue.net/2015/02/01/a-play-of-probability/)
    * Gabriel: [Link](http://your-link-here.com)
    * Joseph: [Link](http://your-link-here.com)
+   * Sergio: [Link](http://your-link-here.com) 
    * Sehwan: [Link](http://your-link-here.com)
    * Oryan: [Link](http://your-link-here.com)
    * Song: [Link](http://your-link-here.com)
    * Brett: [Link](http://your-link-here.com)
    * Nicholas: [Link](http://your-link-here.com)
-   * Chang: [Link](http://your-link-here.com)
+   * CiCi: [Link](http://your-link-here.com)
    * Stream: [Link](http://your-link-here.com)
    * Edson: [Link](http://your-link-here.com)
    * Craig: [Link](http://your-link-here.com)
    * Joanna: [Link](http://your-link-here.com)
    * Tigran: [Link](http://your-link-here.com)
-
