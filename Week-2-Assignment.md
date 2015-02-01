@@ -17,7 +17,7 @@ Choose one or create your own.
 ### Directions
    * Document your work on the web and link to it below.  
    * Add a <b>copy</b> of your work to our shared Google Drive folder.
-   * Post by <b>10AM on Monday morning, Feb 2nd</b>.  I will go through and select 3-5 assignments to review in class.
+   * Post by <b>10AM on Monday morning, Feb 9th</b>.  I will go through and select 3-5 assignments to review in class.
 
 ### Contribute at least 1 question to help direct what we discuss in class [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
    * <b>Name Optional</b> Question goes here...
