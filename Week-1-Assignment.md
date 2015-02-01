@@ -38,4 +38,5 @@
 
 ### Post your work
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W01)
+   * [Chrisanthy Surya](http://alilsegue.net/2015/02/01/a-play-of-probability/)
    * [Name](http://your-link-here.com)
