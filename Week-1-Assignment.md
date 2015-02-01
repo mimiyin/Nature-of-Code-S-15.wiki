@@ -40,7 +40,7 @@
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W01)
    * [Chrisanthy Surya](http://alilsegue.net/2015/02/01/a-play-of-probability/)
    * Gabriel 
-   * Joseph 
+   * [Joseph MANGO] (http://jmangoitp.com/perlin-noise-tests-in-3d/)
    * Sergio 
    * Sehwan 
    * Oryan 
