@@ -40,6 +40,9 @@
 
    *  <b>Gabriel</b> While working with various figures, what would be the most efficient way to add each one a different Perlin noise. 
 
+   *  <b>Karthik</b> What are some applications of dot product of 2 Vectors and cross product of 2 Vectors. || If you could explain a little bit about acceleration towards a point.
+
+
 
 ### Post your work
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W01)
