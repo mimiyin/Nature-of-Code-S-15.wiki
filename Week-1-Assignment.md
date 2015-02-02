@@ -38,7 +38,7 @@
    * <b>Tigran</b> I would just like to hear a bit more about 2D noise.   
 
 
-   *  <b>Gabriel</b> While working with various objects, what would be the most efficient way to add each one a different Perlin noise. 
+   *  <b>Gabriel</b> While working with various figures, what would be the most efficient way to add each one a different Perlin noise. 
 
 
 ### Post your work
