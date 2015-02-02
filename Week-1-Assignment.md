@@ -54,7 +54,7 @@
    * Oryan 
    * [Song] (http://www.songhitp.com/?p=428) 
    * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
-   * [Nicholas] (http://nickbratton.com/category/itp/nature-of-code/)
+   * [Nick] (http://nickbratton.com/category/itp/nature-of-code/)
    * [CiCi](http://www.liuchangitp.com/random-walker/) 
    * [Stream](http://streamgao.com/?p=709)
    * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
