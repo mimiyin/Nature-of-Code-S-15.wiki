@@ -44,7 +44,7 @@
    * Sergio 
    * [Sehwan] (http://thinkingclay.com/index.php/week1_-tree/) 
    * Oryan 
-   * Song 
+   * [Song] (http://www.songhitp.com/?p=428) 
    * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
    * Nicholas 
    * [CiCi](http://www.liuchangitp.com/random-walker/) 
