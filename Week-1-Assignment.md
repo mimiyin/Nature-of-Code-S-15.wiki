@@ -51,7 +51,7 @@
    * [Joseph MANGO] (http://jmangoitp.com/perlin-noise-tests-in-3d/)
    * [Sergio] (http://itp.smorad.com/2015/02/random-walkers-vectors/)
    * [Sehwan] (http://thinkingclay.com/index.php/week1_-tree/) 
-   * Oryan 
+   * [Oryan] (http://www.oryan1.com/target-perlin-and-vector/) 
    * [Song] (http://www.songhitp.com/?p=428) 
    * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
    * [Nick] (http://nickbratton.com/category/itp/nature-of-code/)
