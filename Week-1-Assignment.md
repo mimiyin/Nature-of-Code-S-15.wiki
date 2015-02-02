@@ -37,8 +37,8 @@
    * <b>Song</b> Is there supposed to be a discernible Perlin smoothness to [exercise 1.6 "implement acceleration with Perlin noise"?] (https://gist.github.com/SongHia/ae1b081e29e6f2ff95a0)
    * <b>Tigran</b> I would just like to hear a bit more about 2D noise.   
 
- * <b>Gabriel</b> While working with various objects, what would be the most efficient way to add each one a different Perlin noise. 
-   * <b>Name Optional</b> Question goes here...
+
+   *  <b>Gabriel</b> While working with various objects, what would be the most efficient way to add each one a different Perlin noise. 
 
 
 ### Post your work
