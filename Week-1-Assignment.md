@@ -36,12 +36,14 @@
    * <b>Cici Liu</b> I hava a question about 2D noise.I can understand 1D noise. For example, if there is the code"float xloc = map(noise(x),0,1,0,width);", I could know the noise(x) should be a float number between 0~1. But if there is a 2D noise, the code should be like "float xloc = map(noise(x,y),0,1,0,width);". So, here, how many value the noise(x,y) generate? The answer is one value. So, what the calculation process inside here? 
    * <b>Song</b> Is there supposed to be a discernible Perlin smoothness to [exercise 1.6 "implement acceleration with Perlin noise"?] (https://gist.github.com/SongHia/ae1b081e29e6f2ff95a0)
    * <b>Tigran</b> I would just like to hear a bit more about 2D noise.   
+ * <b>Gabriel</b> While working with various objects, what would be the most efficient way to add each one a different Perlin noise. 
    * <b>Name Optional</b> Question goes here...
+
 
 ### Post your work
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W01)
    * [Chrisanthy Surya](http://alilsegue.net/2015/02/01/a-play-of-probability/)
-   * Gabriel 
+   * [Gabriel] (http://www.gandradep.com/?p=278)
    * [Joseph MANGO] (http://jmangoitp.com/perlin-noise-tests-in-3d/)
    * [Sergio] (http://itp.smorad.com/2015/02/random-walkers-vectors/)
    * [Sehwan] (http://thinkingclay.com/index.php/week1_-tree/) 
