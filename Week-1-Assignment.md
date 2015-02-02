@@ -42,7 +42,7 @@
    * [Chrisanthy Surya](http://alilsegue.net/2015/02/01/a-play-of-probability/)
    * Gabriel 
    * [Joseph MANGO] (http://jmangoitp.com/perlin-noise-tests-in-3d/)
-   * Sergio 
+   * [Sergio] (http://itp.smorad.com/2015/02/random-walkers-vectors/)
    * [Sehwan] (http://thinkingclay.com/index.php/week1_-tree/) 
    * Oryan 
    * [Song] (http://www.songhitp.com/?p=428) 
