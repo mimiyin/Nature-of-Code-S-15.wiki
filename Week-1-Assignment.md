@@ -45,7 +45,7 @@
    * Sehwan 
    * Oryan 
    * Song 
-   * Brett 
+   * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
    * Nicholas 
    * CiCi 
    * Stream 
