@@ -35,6 +35,7 @@
    * <b>Nick</b> I'm struggling to understand the some of the logic in the self-avoiding walk example. I've printlined "ok" the lines right before and right after while(!ok) and the program enters the while loop if ok = false when it was initialized as false. Does while(!ok) not actually mean, while ok is different from what it just was? Does while(!ok) mean while ok is false? Via printline I've found that we only exit the while loop if have to evaluate "else" in the if/else statement in lines53-60.
    * <b>Cici Liu</b> I hava a question about 2D noise.I can understand 1D noise. For example, if there is the code"float xloc = map(noise(x),0,1,0,width);", I could know the noise(x) should be a float number between 0~1. But if there is a 2D noise, the code should be like "float xloc = map(noise(x,y),0,1,0,width);". So, here, how many value the noise(x,y) generate? The answer is one value. So, what the calculation process inside here? 
    * <b>Song</b> Is there supposed to be a discernible Perlin smoothness to [exercise 1.6 "implement acceleration with Perlin noise"?] (https://gist.github.com/SongHia/ae1b081e29e6f2ff95a0)
+   * <b>Tigran</b> I would just like to hear a bit more about 2D noise.   
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
@@ -53,4 +54,4 @@
    * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-assignment-1-perlin-noise/) 
    * [Joanna](http://www.iamjoanna.com/blog/?p=280) 
-   * Tigran 
+   * [Tigran](http://itp.openthy.com/noc/2015/2/2/noc-1) 
