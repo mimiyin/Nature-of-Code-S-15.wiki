@@ -42,7 +42,7 @@
    * Gabriel 
    * [Joseph MANGO] (http://jmangoitp.com/perlin-noise-tests-in-3d/)
    * Sergio 
-   * Sehwan 
+   * [Sehwan] (http://thinkingclay.com/index.php/week1_-tree/) 
    * Oryan 
    * Song 
    * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
