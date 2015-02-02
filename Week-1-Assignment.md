@@ -49,7 +49,7 @@
    * Nicholas 
    * CiCi 
    * Stream 
-   * Edson 
+   * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
    * Craig 
    * Joanna 
    * Tigran 
