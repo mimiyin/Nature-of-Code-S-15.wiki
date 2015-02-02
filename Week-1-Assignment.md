@@ -51,5 +51,5 @@
    * Stream 
    * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
    * Craig 
-   * Joanna 
+   * [Joanna](http://www.iamjoanna.com/blog/?p=280) 
    * Tigran 
