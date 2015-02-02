@@ -50,6 +50,6 @@
    * CiCi 
    * Stream 
    * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
-   * [Craig] (http://www.craigwentdigital.com/category/nature-of-code/) 
+   * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-assignment-1-perlin-noise/) 
    * [Joanna](http://www.iamjoanna.com/blog/?p=280) 
    * Tigran 
