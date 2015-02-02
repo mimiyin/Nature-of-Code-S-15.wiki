@@ -50,7 +50,7 @@
    * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
    * Nicholas 
    * [CiCi](http://www.liuchangitp.com/random-walker/) 
-   * Stream 
+   * [Stream](http://streamgao.com/?p=709)
    * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-assignment-1-perlin-noise/) 
    * [Joanna](http://www.iamjoanna.com/blog/?p=280) 
