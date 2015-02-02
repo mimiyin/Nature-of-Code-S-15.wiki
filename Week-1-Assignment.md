@@ -47,7 +47,7 @@
    * Song 
    * [Brett Stiller](http://www.brettstiller.com/itpblog/self-avoiding-walker)
    * Nicholas 
-   * CiCi 
+   * [CiCi](http://www.liuchangitp.com/random-walker/) 
    * Stream 
    * [Edson] (https://medium.com/@edsonsoares/vector-basics-on-processing-aad95bb1f6f8) 
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-assignment-1-perlin-noise/) 
