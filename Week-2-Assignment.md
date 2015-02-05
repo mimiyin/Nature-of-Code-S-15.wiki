@@ -23,7 +23,7 @@ Choose one or create your own.
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
-   * AV Sehyun Kim
+   * (AV Sehyun Kim)[http://kimsehyun.kr/#NOC_W02]
    * Chrisanthy Surya
    * Gabriel
    * Joseph MANGO
