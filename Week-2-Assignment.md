@@ -38,7 +38,7 @@ Choose one or create your own.
    * CiCi 
    * Stream
    * Edson
-   * Craig -- Snowfall [http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/]
+   * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
    * Joanna
    * Tigran
    * Karthik
