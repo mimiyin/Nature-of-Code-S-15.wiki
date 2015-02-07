@@ -13,6 +13,8 @@ Choose one or create your own.
 * Research a force not covered in class and implement it as a vector.
 * Use the concept of forces to visualize some input (could be data, literal example would be get windspeed online and translate to a wind force in Processing, but feel free to think more abstractly)
 * Build a sketch that has both "Movers" and "Attractors".  What if you make the Attractors invisible?  Can you create a pattern / design from the trails of objects moving around attractors?  See the [Metropop Denim project by Clayton Cubitt and Tom Carden](http://processing.org/exhibition/works/metropop/) for an example.
+* Model the [terminal velocity of a cat].(Are you trying to pass in a single color value or an array of colors?
+)
 
 ### Directions
    * Document your work on the web and link to it below.  
