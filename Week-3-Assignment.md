@@ -22,7 +22,7 @@
 * Use oscillation to control the timing of events on the screen: sounds, the appearance and disappearance of elements.
 * Create polyrhythms with different oscillating patterns that come in and out of phase with each other.
 * Create oscillating pitch patterns in sound.
-* Use oscillating to control the playback of a video.
+* Oscillate playback position or speed of a video.
 
 As always, please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 9am on Monday morning, Feb 23rd.  I will go through them and select ~5 assignments to look at in class.  
 
