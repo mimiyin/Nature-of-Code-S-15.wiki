@@ -3,7 +3,7 @@
       * How would you go about taking the [AdditiveWave](https://github.com/shiffman/The-Nature-of-Code-Examples/blob/master/chp3_oscillation/AdditiveWave/AdditiveWave.pde) example from Chapter 3 and refashioning it as a Particle System?
       * What are some good examples where inheritance would be useful?
 
-### Incorporate oscillatory motion into a previous assignment (or create a new one).  Some suggestions:
+### Oscillate! Add it to a previous assignment or make a new one.  Some suggestions:
 
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://github.com/shiffman/The-Nature-of-Code-Examples/tree/master/chp3_oscillation/AttractionArrayWithOscillation)
 * Play with [polar roses](http://en.wikipedia.org/wiki/Rose_%28mathematics%29)
