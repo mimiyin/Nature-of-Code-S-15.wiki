@@ -27,7 +27,7 @@ Choose one or create your own.
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W02)
    * Chrisanthy Surya
    * Gabriel
-   * Joseph MANGO
+   * [Joseph Mango](http://jmangoitp.com/liquid-drag-drag-with-particle-system/)
    * Sergio
    * Sehwan
    * Oryan
