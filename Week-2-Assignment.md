@@ -34,7 +34,7 @@ Choose one or create your own.
    * Song
    * Brett Stiller
    * Nick
-   * CiCi 
+   * CiCi --[Attractor Algorithm-Firework](http://www.liuchangitp.com/attractor-algorithm-firework/)
    * Stream
    * Edson
    * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
