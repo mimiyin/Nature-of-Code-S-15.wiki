@@ -36,7 +36,7 @@ Choose one or create your own.
    * Nick
    * CiCi --[Attractor Algorithm-Firework](http://www.liuchangitp.com/attractor-algorithm-firework/)
    * Stream
-   * Edson
+   * Edson -- [Flying Balloons] (https://medium.com/@edsonsoares/air-forces-8025993b66e8)
    * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
    * Joanna
    * Tigran
