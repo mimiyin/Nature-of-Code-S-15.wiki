@@ -1,7 +1,7 @@
 ## Preview
-   * Videos + Book Chapters, Examples for Week 4
-      * Can you take the [AdditiveWave](https://github.com/shiffman/The-Nature-of-Code-Examples/blob/master/chp3_oscillation/AdditiveWave/AdditiveWave.pde) example from Chapter 3 and refashion it as a Particle System?
-      * Can you think of some good examples where inheritance would be useful?
+   * Videos + Book Chapters, Examples for Week
+      * How would you go about taking the [AdditiveWave](https://github.com/shiffman/The-Nature-of-Code-Examples/blob/master/chp3_oscillation/AdditiveWave/AdditiveWave.pde) example from Chapter 3 and refashioning it as a Particle System?
+      * What are some good examples where inheritance would be useful?
 
 ### Incorporate oscillatory motion into a previous assignment (or create a new one).  Some suggestions:
 
