@@ -30,20 +30,20 @@ As always, please create a web page to document your homework. Make sure it incl
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
-   * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W02)
+   * AV Sehyun Kim
    * Chrisanthy Surya
    * Gabriel
-   * [Joseph Mango](http://jmangoitp.com/liquid-drag-drag-with-particle-system/)
+   * Joseph Mango
    * Sergio
    * Sehwan
    * Oryan
    * Song
    * Brett Stiller
    * Nick
-   * CiCi --[Attractor Algorithm-Firework](http://www.liuchangitp.com/attractor-algorithm-firework/)
+   * CiCi
    * Stream
    * Edson
-   * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
+   * Craig
    * Joanna
    * Tigran
    * Karthik
