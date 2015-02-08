@@ -1,7 +1,7 @@
 ## Preview
    * Videos + Book Chapters, Examples for Week 3
       * What is the relationship between sin/cos/tan waves, Pythagorean Theorem and circles? Can you draw it?
-      * Take one of the Spring or Pendulum examples and draw a vector diagram that represents all of the vector math that’s happening in 1 frame of animation?
+      * What are the advantages of modeling a spring with Hooke's Law over simply using a sin or cos function?   
       * Why would it be hard to model a chain of pendulums?
 
 Choose one or create your own.
