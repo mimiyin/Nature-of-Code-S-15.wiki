@@ -39,6 +39,6 @@ Choose one or create your own.
    * Stream
    * Edson -- [Flying Balloons] (https://medium.com/@edsonsoares/air-forces-8025993b66e8)
    * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
-   * Joanna
+   * Joanna [attract-repel](http://www.iamjoanna.com/blog/)
    * Tigran [PaintingsOnTheWall] (http://itp.openthy.com/noc/2015/2/9/noc-2-experiments-with-physics)
    * Karthik --[MovingRamp](http://www.karthikpatanjali.com/Blogs/week-2-ramp/)
