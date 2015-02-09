@@ -1,7 +1,7 @@
 ## Preview
    * Videos + Book Chapters, Examples for Week 3
       * What is the relationship between sin/cos/tan waves, Pythagorean Theorem and circles? Can you draw it?
-      * Will a pendulum ever swing past it's starting angle? Looking at the formula for it, why not?
+      * Will a pendulum ever swing past it's starting angle? Looking at the formula, why not?
       * Why would it be hard to model a chain of pendulums?
       * What are the advantages of modeling a spring with Hooke's Law over simply using a sin or cos function?   
 
