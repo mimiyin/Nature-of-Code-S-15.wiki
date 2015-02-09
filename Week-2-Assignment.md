@@ -26,7 +26,7 @@ Choose one or create your own.
 ### Post your work
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W02)
    * [Chrisanthy Surya] (http://alilsegue.net/2015/02/09/rough-patches/)
-   * Gabriel
+   * Gabriel [edge force](http://www.gandradep.com/?p=300)
    * [Joseph Mango](http://jmangoitp.com/liquid-drag-drag-with-particle-system/)
    * Sergio
    * Sehwan - [Baseball Pitch](http://thinkingclay.com/index.php/week_2-case-study-using-air-friction)
