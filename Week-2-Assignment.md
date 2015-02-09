@@ -25,7 +25,7 @@ Choose one or create your own.
 
 ### Post your work
    * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W02)
-   * Chrisanthy Surya
+   * [Chrisanthy Surya] (http://alilsegue.net/2015/02/09/rough-patches/)
    * Gabriel
    * [Joseph Mango](http://jmangoitp.com/liquid-drag-drag-with-particle-system/)
    * Sergio
