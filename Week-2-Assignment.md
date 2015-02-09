@@ -32,7 +32,7 @@ Choose one or create your own.
    * [Sergio] (http://itp.smorad.com/2015/02/forces-attractors/)
    * Sehwan - [Baseball Pitch](http://thinkingclay.com/index.php/week_2-case-study-using-air-friction)
    * Oryan
-   * Song
+   * [Song] (http://www.songhitp.com/?p=453) 
    * Brett Stiller
    * [Nick] (http://nickbratton.com/category/itp/nature-of-code/)
    * CiCi --[Attractor Algorithm-Firework](http://www.liuchangitp.com/attractor-algorithm-firework/)
