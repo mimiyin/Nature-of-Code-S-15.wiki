@@ -33,7 +33,7 @@ Choose one or create your own.
    * Oryan
    * Song
    * Brett Stiller
-   * Nick
+   * [Nick] -- (http://nickbratton.com/category/itp/nature-of-code/)
    * CiCi --[Attractor Algorithm-Firework](http://www.liuchangitp.com/attractor-algorithm-firework/)
    * Stream
    * Edson -- [Flying Balloons] (https://medium.com/@edsonsoares/air-forces-8025993b66e8)
