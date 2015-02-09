@@ -1,8 +1,9 @@
 ## Preview
    * Videos + Book Chapters, Examples for Week 3
       * What is the relationship between sin/cos/tan waves, Pythagorean Theorem and circles? Can you draw it?
-      * What are the advantages of modeling a spring with Hooke's Law over simply using a sin or cos function?   
+      * Will a pendulum ever swing past it's starting angle? Looking at the formula for it, why not?
       * Why would it be hard to model a chain of pendulums?
+      * What are the advantages of modeling a spring with Hooke's Law over simply using a sin or cos function?   
 
 Choose one or create your own.
 * Rework your motion sketch from week 1 using PVector.  Try incorporating the concept of _forces_ into the environment by affecting _only_ the acceleration.   Create a formula for calculating a dynamic acceleration, one that changes over time based on any number of factors.  What happens if you make more than one object via an array.
