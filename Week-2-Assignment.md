@@ -29,7 +29,7 @@ Choose one or create your own.
    * Gabriel
    * [Joseph Mango](http://jmangoitp.com/liquid-drag-drag-with-particle-system/)
    * Sergio
-   * Sehwan
+   * Sehwan - [Baseball Pitch](http://thinkingclay.com/index.php/week_2-case-study-using-air-friction)
    * Oryan
    * Song
    * Brett Stiller
