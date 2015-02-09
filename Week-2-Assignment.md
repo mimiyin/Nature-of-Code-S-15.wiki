@@ -40,4 +40,4 @@ Choose one or create your own.
    * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
    * Joanna
    * Tigran
-   * Karthik
+   * Karthik --[MovingRamp](http://www.karthikpatanjali.com/Blogs/week-2-ramp/)
