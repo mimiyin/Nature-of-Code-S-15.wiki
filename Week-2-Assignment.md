@@ -28,7 +28,7 @@ Choose one or create your own.
    * [Chrisanthy Surya] (http://alilsegue.net/2015/02/09/rough-patches/)
    * Gabriel [edge force](http://www.gandradep.com/?p=300)
    * [Joseph Mango](http://jmangoitp.com/liquid-drag-drag-with-particle-system/)
-   * Sergio
+   * [Sergio] (http://itp.smorad.com/2015/02/forces-attractors/)
    * Sehwan - [Baseball Pitch](http://thinkingclay.com/index.php/week_2-case-study-using-air-friction)
    * Oryan
    * Song
