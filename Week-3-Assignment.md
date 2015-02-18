@@ -26,7 +26,7 @@
 
 As always, please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 9am on Monday morning, Feb 23rd.  I will go through them and select ~5 assignments to look at in class.  
 
-### Add at least 1 question about Chapter 4: Particle Systems and Inheritance below: 
+### Add questions about Chapter 4: Particle Systems and Inheritance below: 
    * [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
    * <b>Name Optional</b> Question goes here...
 
