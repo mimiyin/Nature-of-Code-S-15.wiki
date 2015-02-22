@@ -40,7 +40,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Oryan
    * Song
    * Brett Stiller
-   * Nick
+   * [Nick] (http://nickbratton.com/?p=1459)
    * CiCi
    * Stream
    * Edson
