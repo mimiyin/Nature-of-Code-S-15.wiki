@@ -31,7 +31,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * <b>Name Optional</b> Question goes here...
 
 ### Post your work
-   * AV Sehyun Kim
+   * [AV Sehyun Kim] (http://kimsehyun.kr/#NOC_W03)
    * Chrisanthy Surya
    * Gabriel
    * Joseph Mango
