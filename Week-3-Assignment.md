@@ -39,10 +39,8 @@ Please create a web page to document your homework. Make sure it include some vi
    * [Sehwan] (http://thinkingclay.com/index.php/week3_-phasechangingball_3d)
    * [Oryan] (http://www.oryan1.com/oscillation/)
    * [Song] (http://www.songhitp.com/?p=512)
-   * Brett Stiller
    * [Nick] (http://nickbratton.com/?p=1459)
    * [CiCi](http://www.liuchangitp.com/blowing-particle/)
-   * Stream
    * [Edson] (https://medium.com/@edsonsoares/double-pendulum-wip-77b3215c49e4)
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-3-oscillations/)
    * [Joanna](http://www.iamjoanna.com/blog/?p=317)
