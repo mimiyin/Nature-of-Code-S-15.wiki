@@ -45,6 +45,6 @@ Please create a web page to document your homework. Make sure it include some vi
    * Stream
    * [Edson] (https://medium.com/@edsonsoares/double-pendulum-wip-77b3215c49e4)
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-3-oscillations/)
-   * Joanna
+   * [Joanna](http://www.iamjoanna.com/blog/?p=317)
    * [Tigran] (http://itp.openthy.com/noc/2015/2/23/noc-week-3)
    * Karthik
