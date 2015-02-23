@@ -44,7 +44,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * CiCi
    * Stream
    * Edson
-   * Craig
+   * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-3-oscillations/)
    * Joanna
    * Tigran
    * Karthik
