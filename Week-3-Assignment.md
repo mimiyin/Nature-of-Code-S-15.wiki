@@ -32,7 +32,7 @@ Please create a web page to document your homework. Make sure it include some vi
 
 ### Post your work
    * [AV Sehyun Kim] (http://kimsehyun.kr/#NOC_W03)
-   * Chrisanthy Surya
+   * [Chrisanthy Surya] (http://alilsegue.net/2015/02/22/multiple-pendulums/)
    * [Gabriel](http://www.gandradep.com/?p=341)
    * Joseph Mango
    * [Sergio] (http://itp.smorad.com/2015/02/angular-motion-oscillation/)
