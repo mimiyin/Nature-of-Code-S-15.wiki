@@ -35,7 +35,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Chrisanthy Surya
    * [Gabriel](http://www.gandradep.com/?p=341)
    * Joseph Mango
-   * Sergio
+   * [Sergio] (http://itp.smorad.com/2015/02/angular-motion-oscillation/)
    * Sehwan
    * Oryan
    * Song
