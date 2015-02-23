@@ -33,7 +33,7 @@ Please create a web page to document your homework. Make sure it include some vi
 ### Post your work
    * [AV Sehyun Kim] (http://kimsehyun.kr/#NOC_W03)
    * Chrisanthy Surya
-   * Gabriel
+   * [Gabriel](http://www.gandradep.com/?p=341)
    * Joseph Mango
    * Sergio
    * Sehwan
