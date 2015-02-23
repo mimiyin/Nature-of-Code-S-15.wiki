@@ -36,7 +36,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * [Gabriel](http://www.gandradep.com/?p=341)
    * Joseph Mango
    * [Sergio] (http://itp.smorad.com/2015/02/angular-motion-oscillation/)
-   * Sehwan
+   * [Sehwan] (http://thinkingclay.com/index.php/week3_-phasechangingball_3d)
    * [Oryan] (http://www.oryan1.com/oscillation/)
    * [Song] (http://www.songhitp.com/?p=512)
    * Brett Stiller
