@@ -37,7 +37,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Joseph Mango
    * [Sergio] (http://itp.smorad.com/2015/02/angular-motion-oscillation/)
    * Sehwan
-   * Oryan
+   * [Oryan] (http://www.oryan1.com/oscillation/)
    * Song
    * Brett Stiller
    * [Nick] (http://nickbratton.com/?p=1459)
