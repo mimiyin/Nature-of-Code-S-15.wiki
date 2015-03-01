@@ -1,5 +1,5 @@
 ## Preview
-   * Videos + Book Chapters, Examples for Week
+   * Videos + Book Chapters, Examples for Week 5
       * For each of the examples, what can the autonomous agent perceive?
       * For each of the examples, how does the agent react to its environment? What are its priorities?
 
