@@ -1,0 +1,36 @@
+## Preview
+   * Videos + Book Chapters, Examples for Week 6: Physics Libraries
+
+### Autonomous Agents!
+* Add some element of "steering" to a previous sketch that models forces.
+* Create a world where creatures pursue good things (e.g. Prey) and run away from bad things (e.g. Predators)
+* Interfere with steering behavior with noise, probability, or oscillation.
+* Design your own crazy Flowfield. Use a sound file or image to build your Flowfield.
+* Introduce gusts of wind that break up a Flocking System.
+* Steer towards color, pitch, something non-spatial.
+* Create a Flocking System of colors or sound.
+
+Please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 10am on Monday morning, Mar 2.  I will go through them and select ~5 assignments to look at in class.  
+
+### Add questions about Chapters 1-5 
+   * [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
+   * <b>Name Optional</b> Question goes here...
+
+### Post your work
+   * AV Sehyun Kim
+   * Chrisanthy Surya
+   * Gabriel
+   * Joseph Mango
+   * Sergio
+   * Sehwan
+   * Oryan
+   * Song
+   * Brett Stiller
+   * Nick
+   * CiCi
+   * Stream
+   * Edson
+   * Craig
+   * Joanna
+   * Tigran
+   * Karthik
