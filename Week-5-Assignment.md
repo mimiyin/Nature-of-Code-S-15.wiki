@@ -10,7 +10,7 @@
 * Steer towards color, pitch, something non-spatial.
 * Create a Flocking System of colors or sound.
 
-Please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 10am on Monday morning, Mar 2.  I will go through them and select ~5 assignments to look at in class.  
+Please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 10am on Monday morning, Mar 9.  I will go through them and select ~5 assignments to look at in class.  
 
 ### Add questions about Chapters 1-5 
    * [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
