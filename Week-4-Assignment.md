@@ -20,7 +20,7 @@ Please create a web page to document your homework. Make sure it include some vi
 
 ### Post your work
    * AV Sehyun Kim
-   * Chrisanthy Surya
+   * Chrisanthy Surya [Dali Shatter Effect](http://alilsegue.net/2015/03/01/dali-shatter-effect/), [code](https://www.dropbox.com/sh/z2c4o62sm54rd94/AACW_3cY2dRlfhOQXj0RofDDa?dl=0)
    * Gabriel
    * Joseph Mango
    * Sergio
