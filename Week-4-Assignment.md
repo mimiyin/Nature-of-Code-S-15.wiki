@@ -34,6 +34,6 @@ Please create a web page to document your homework. Make sure it include some vi
    * Stream
    * Edson [Dolphins] (https://medium.com/@edsonsoares/particle-systems-cace9673740a)
    * Craig -- [Seiffert's Spherical Spiral] (http://www.craigwentdigital.com/2015/03/nature-of-code-week-5-particle-systems/)
-   * Joanna 
+   * [Joanna](http://www.iamjoanna.com/blog/?p=326)
    * Tigran
    * Karthik [Fireworks](http://www.karthikpatanjali.com/Blogs/week-4-fireworks/)
