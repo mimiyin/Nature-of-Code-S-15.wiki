@@ -28,10 +28,8 @@ Please create a web page to document your homework. Make sure it include some vi
    * Sehwan [Cell] (http://thinkingclay.com/index.php/week4_-cell/)
    * Oryan
    * [Song] (http://www.songhitp.com/?p=531)
-   * Brett Stiller
    * Nick
    * CiCi [Drawio](http://104.131.170.245:3000/drawio/view/)
-   * Stream
    * Edson [Dolphins] (https://medium.com/@edsonsoares/particle-systems-cace9673740a)
    * Craig -- [Seiffert's Spherical Spiral] (http://www.craigwentdigital.com/2015/03/nature-of-code-week-5-particle-systems/)
    * [Joanna](http://www.iamjoanna.com/blog/?p=326)
