@@ -25,7 +25,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Gabriel
    * Joseph Mango
    * Sergio [Roots] (http://itp.smorad.com/2015/03/particle-systems/)
-   * Sehwan
+   * Sehwan [Cell] (http://thinkingclay.com/index.php/week4_-cell/)
    * Oryan
    * Song
    * Brett Stiller
