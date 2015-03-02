@@ -23,7 +23,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * AV Sehyun Kim [Particle System](http://kimsehyun.kr/#NOC_W04)
    * Chrisanthy Surya [Dali Shatter Effect](http://alilsegue.net/2015/03/01/dali-shatter-effect/), [code](https://www.dropbox.com/sh/z2c4o62sm54rd94/AACW_3cY2dRlfhOQXj0RofDDa?dl=0)
    * Gabriel [confetti ball] (http://www.gandradep.com/?p=344)
-   * Joseph Mango
+   * Joseph Mango [Core] (http://jmangoitp.com/core-spin/)
    * Sergio [Roots] (http://itp.smorad.com/2015/03/particle-systems/)
    * Sehwan [Cell] (http://thinkingclay.com/index.php/week4_-cell/)
    * Oryan
