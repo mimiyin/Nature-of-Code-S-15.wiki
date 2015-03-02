@@ -25,10 +25,8 @@ Please create a web page to document your homework. Make sure it include some vi
    * Sehwan
    * Oryan
    * Song
-   * Brett Stiller
    * Nick
    * CiCi
-   * Stream
    * Edson
    * Craig
    * Joanna
