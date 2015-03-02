@@ -16,7 +16,8 @@ Please create a web page to document your homework. Make sure it include some vi
 
 ### Add questions about Chapter 5: Autonomous Agents: 
    * [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
-   * <b>Name Optional</b> Question goes here...
+   * <b>Edson</b> Does it make sense to use subclasses when you have a particle object that can be used with different images? Does this slow down performance? Or should we just a for loop in the main sketch.
+ * <b>Edson</b> It's a more a comment than a question. As we start to work with subclasses and polymorphism I get easily lost with the parameters that we have to pass in the constructors. I feel like everything that you have to pass between become lost in a maze. I can't connect the dots. Is there anyway to make this flow easier to see?
 
 ### Post your work
    * AV Sehyun Kim [Particle System](http://kimsehyun.kr/#NOC_W04)
