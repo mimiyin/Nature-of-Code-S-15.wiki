@@ -1,6 +1,6 @@
 # Mix 'n Match Midterm
 
-See how many of the concepts from Weeks 1-6 you can squeeze into 1 idea!
+Extend one of your previous assignments. Start something new. Or build your own Frankenstein project! Flex your nature of code muscles and see how many of the concepts from Weeks 1-6 you can squeeze into 1 idea!
 
 Your midterm can be anything that **builds off of** or **is inspired by** the concepts we've covered this first half of the semester (motion and physics).  You should feel free to think non-traditionally, i.e. your midterm need not be a Processing sketch.  The midterm does not need to be a fully realized project, it is useful to use this time to build out a single component of a larger idea or test out a concept that you are thinking about for a final.  If you are stuck, feel free to come and talk to me.  Or try one of these suggestions:
 
