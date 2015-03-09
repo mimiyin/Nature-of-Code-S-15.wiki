@@ -22,7 +22,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Chrisanthy Surya
    * Gabriel --[unity will let us survive](http://www.gandradep.com/?p=370)
    * Joseph Mango
-   * Sergio -- [Sea Predator] (http://itp.smorad.com/2015/03/autonomous-agents/)
+   * Sergio -- [Sea Agents] (http://itp.smorad.com/2015/03/autonomous-agents/)
    * Sehwan
    * Oryan
    * Song
