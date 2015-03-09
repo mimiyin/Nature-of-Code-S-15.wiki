@@ -26,7 +26,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Oryan
    * Song
    * Nick
-   * CiCi-[http://www.liuchangitp.com/liquidfun_box2d/]
+   * CiCi --[LiquidFun](http://www.liuchangitp.com/liquidfun_box2d/)
    * Edson
    * Craig
    * Joanna
