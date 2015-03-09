@@ -15,6 +15,7 @@ Please create a web page to document your homework. Make sure it include some vi
 ### Add questions about Chapters 1-5 
    * [Examples of Questions](https://github.com/ITPNYU/ICM-2014/wiki/Examples-Questions)
    * <b>Name Optional</b> Question goes here...
+   * <b>Oryan</b> Whats the different between an empty PVector and a PVector that equals null?
 
 ### Post your work
    * AV Sehyun Kim
