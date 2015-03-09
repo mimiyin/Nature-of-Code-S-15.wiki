@@ -28,7 +28,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Song
    * Nick
    * CiCi --[LiquidFun](http://www.liuchangitp.com/liquidfun_box2d/)
-   * Edson
+   * Edson -- [steering / arriving] (https://medium.com/@edsonsoares/steering-and-arriving-b1be735619e9)
    * Craig
    * Joanna
    * Tigran
