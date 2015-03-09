@@ -20,7 +20,7 @@ Please create a web page to document your homework. Make sure it include some vi
 ### Post your work
    * AV Sehyun Kim
    * Chrisanthy Surya
-   * Gabriel
+   * Gabriel --[unity will let us survive](http://www.gandradep.com/?p=370)
    * Joseph Mango
    * Sergio
    * Sehwan
