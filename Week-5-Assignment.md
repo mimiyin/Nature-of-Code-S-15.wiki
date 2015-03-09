@@ -21,7 +21,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * AV Sehyun Kim [Strange Attractor](http://kimsehyun.kr/#NOC_W05)
    * Chrisanthy Surya
    * Gabriel --[unity will let us survive](http://www.gandradep.com/?p=370)
-   * Joseph Mango
+   * Joseph Mango -- [Flocking] (http://jmangoitp.com/flocking-3d/)
    * Sergio -- [Sea Agents] (http://itp.smorad.com/2015/03/autonomous-agents/)
    * Sehwan
    * Oryan
