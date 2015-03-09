@@ -29,7 +29,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Nick
    * CiCi --[LiquidFun](http://www.liuchangitp.com/liquidfun_box2d/)
    * Edson -- [steering / arriving] (https://medium.com/@edsonsoares/steering-and-arriving-b1be735619e9)
-   * Craig
+   * Craig -- [Generative Portraiture using flocking] (http://www.craigwentdigital.com/2015/03/nature-of-code-week-5-autonomous-agents/)
    * Joanna
    * Tigran
    * Karthik
