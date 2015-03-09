@@ -18,7 +18,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * <b>Oryan</b> Whats the different between an empty PVector and a PVector that equals null?
 
 ### Post your work
-   * AV Sehyun Kim
+   * AV Sehyun Kim [Strange Attractor](http://kimsehyun.kr/#NOC_W05)
    * Chrisanthy Surya
    * Gabriel --[unity will let us survive](http://www.gandradep.com/?p=370)
    * Joseph Mango
