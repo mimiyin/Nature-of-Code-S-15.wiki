@@ -30,6 +30,6 @@ Please create a web page to document your homework. Make sure it include some vi
    * CiCi --[LiquidFun](http://www.liuchangitp.com/liquidfun_box2d/)
    * Edson -- [steering / arriving] (https://medium.com/@edsonsoares/steering-and-arriving-b1be735619e9)
    * Craig -- [Generative Portraiture using flocking] (http://www.craigwentdigital.com/2015/03/nature-of-code-week-5-autonomous-agents/)
-   * Joanna
+   * [Joanna](http://www.iamjoanna.com/blog/?p=335)
    * Tigran [Experiments](http://itp.openthy.com/noc/2015/3/9/noc-5)
    * Karthik
