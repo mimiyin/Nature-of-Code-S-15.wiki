@@ -45,4 +45,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-3-oscillations/)
    * [Joanna](http://www.iamjoanna.com/blog/?p=317)
    * [Tigran] (http://itp.openthy.com/noc/2015/2/23/noc-week-3)
-   * [Karthik](http://www.karthikpatanjali.com/Blogs/week-3-simple-wave-creatures/)
+   * [Karthik](http://www.karthikpatanjali.com/blogs/week-3-simple-wave-creatures/)
