@@ -34,4 +34,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * Craig -- [Seiffert's Spherical Spiral] (http://www.craigwentdigital.com/2015/03/nature-of-code-week-5-particle-systems/)
    * [Joanna](http://www.iamjoanna.com/blog/?p=326)
    * Tigran
-   * Karthik [Fireworks](http://www.karthikpatanjali.com/Blogs/week-4-fireworks/)
+   * Karthik [Fireworks](http://www.karthikpatanjali.com/blogs/week-4-fireworks/)
