@@ -41,4 +41,4 @@ Choose one or create your own.
    * Craig -- [Snowfall] (http://www.craigwentdigital.com/2015/02/nature-of-code-week-2-forces/)
    * Joanna [attract-repel](http://www.iamjoanna.com/blog/)
    * Tigran [PaintingsOnTheWall] (http://itp.openthy.com/noc/2015/2/9/noc-2-experiments-with-physics)
-   * Karthik --[MovingRamp](http://www.karthikpatanjali.com/Blogs/week-2-ramp/)
+   * Karthik --[MovingRamp](http://www.karthikpatanjali.com/blogs/week-2-ramp/)
