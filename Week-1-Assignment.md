@@ -61,4 +61,4 @@
    * [Craig] (http://www.craigwentdigital.com/2015/02/nature-of-code-assignment-1-perlin-noise/) 
    * [Joanna](http://www.iamjoanna.com/blog/?p=280) 
    * [Tigran](http://itp.openthy.com/noc/2015/2/2/noc-1) 
-   * [Karthik](http://www.karthikpatanjali.com/Blogs/week-1-the-soap-bubble-maker/)
+   * [Karthik](http://www.karthikpatanjali.com/blogs/week-1-the-soap-bubble-maker/)
