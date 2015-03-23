@@ -36,7 +36,7 @@ Post a link to your project documentation below:
    * Nick
    * CiCi
    * Edson
-   * Craig [Hairball] - (http://www.craigwentdigital.com/2015/03/nature-of-code-mid-term-project/)
+   * Craig [Hairball] (http://www.craigwentdigital.com/2015/03/nature-of-code-mid-term-project/)
    * Joanna
    * Tigran [Ommmagic](http://104.131.170.239:3000/NOCmid/)
    * Karthik
