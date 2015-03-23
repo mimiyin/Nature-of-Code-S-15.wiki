@@ -26,7 +26,7 @@ Post a link to your project documentation below:
 
 ### Post your work
    * AV Sehyun Kim
-   * Chrisanthy Surya
+   * ]Chrisanthy Surya](http://alilsegue.net/2015/03/23/midterm-frankenstein-project/)
    * [Gabriel](http://www.gandradep.com/?p=374)
    * Joseph Mango
    * Sergio [Sea Predator] (http://itp.smorad.com/2015/03/nature-of-code-midterm-sea-predator/)
