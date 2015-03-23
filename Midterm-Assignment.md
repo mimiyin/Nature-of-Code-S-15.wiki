@@ -29,7 +29,7 @@ Post a link to your project documentation below:
    * Chrisanthy Surya
    * [Gabriel](http://www.gandradep.com/?p=374)
    * Joseph Mango
-   * Sergio
+   * Sergio [Sea Predator] (http://itp.smorad.com/2015/03/nature-of-code-midterm-sea-predator/)
    * Sehwan
    * Oryan
    * Song
