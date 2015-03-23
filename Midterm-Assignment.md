@@ -39,4 +39,4 @@ Post a link to your project documentation below:
    * Craig [Hairball] (http://www.craigwentdigital.com/2015/03/nature-of-code-mid-term-project/)
    * Joanna
    * Tigran [Ommmagic](http://104.131.170.239:3000/NOCmid/)
-   * Karthik
+   * [Karthik] (http://www.karthikpatanjali.com/blogs/2015/3/23/midterm-code-generated-3d-models)
