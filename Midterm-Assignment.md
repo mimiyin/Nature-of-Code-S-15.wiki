@@ -34,7 +34,7 @@ Post a link to your project documentation below:
    * Oryan
    * Song
    * Nick
-   * CiCi
+   * CiCi [Midterm](http://www.liuchangitp.com/nature-of-code-midterm/)
    * Edson
    * Craig [Hairball] (http://www.craigwentdigital.com/2015/03/nature-of-code-mid-term-project/)
    * Joanna
