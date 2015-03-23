@@ -35,7 +35,7 @@ Post a link to your project documentation below:
    * [Song] (http://www.songhitp.com/?p=572)
    * Nick
    * CiCi [Midterm](http://www.liuchangitp.com/nature-of-code-midterm/)
-   * Edson
+   * Edson [Mosaic] (https://medium.com/@edsonsoares/frankenstein-mosaic-a8a81731ee55)
    * Craig [Hairball] (http://www.craigwentdigital.com/2015/03/nature-of-code-mid-term-project/)
    * Joanna
    * Tigran [Ommmagic](http://104.131.170.239:3000/NOCmid/)
