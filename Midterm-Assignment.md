@@ -30,7 +30,7 @@ Post a link to your project documentation below:
    * [Gabriel](http://www.gandradep.com/?p=374)
    * Joseph Mango
    * Sergio [Sea Predator] (http://itp.smorad.com/2015/03/nature-of-code-midterm-sea-predator/)
-   * Sehwan
+   * Sehwan [blossom] (http://thinkingclay.com/index.php/midterm_-blossom/)
    * Oryan
    * Song
    * Nick
