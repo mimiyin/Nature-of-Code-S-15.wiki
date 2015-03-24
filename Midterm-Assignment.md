@@ -25,7 +25,7 @@ Your midterm can be anything that **builds off of** or **is inspired by** the co
 Post a link to your project documentation below:
 
 ### Post your work
-   * AV Sehyun Kim
+   * [AV Sehyun Kim](http://kimsehyun.kr/#NOC_W06)
    * [Chrisanthy Surya](http://alilsegue.net/2015/03/23/midterm-frankenstein-project/)
    * [Gabriel](http://www.gandradep.com/?p=374)
    * Joseph Mango
