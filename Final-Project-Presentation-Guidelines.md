@@ -1,0 +1,26 @@
+# Final Project Presentation Guidelines
+
+Your final project is a four week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be on Monday, April 6th and Monday, April 13th. 
+
+The final project should be a creative project that *builds off* of or *is inspired by* the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming
+
+Link below to your final project proposal.  It's up to you to best present your idea, but at a minimum you should include:
+
+* Title and short paragraph description
+* Visual documentation -- drawings, videos, images, code sketches, etc
+* Links to inspiration and source material
+
+### April 6th
+- Collect ideas, sources of inspirations. Prepare questions for the class to help you narrow your focus.
+
+### April 13th
+- Prepare early explorations of your idea in code. Prepare questions for the class to ask for feedback on what you've done.
+
+### Some final projects from last year to reference
+
+* [Maria Paula Light Forest](http://itp.nyu.edu/~msd403/blog/?p=968)
+* [Katie Adee Math Tank](http://itp.katieadee.com/?cat=12)
+* [Jorge and Vanessa Frog Game](King of the Frogs)
+* [Asli Four Seasons](http://asliaydin.net/noc/)
+* [Bill Mutone](http://itp.nyu.edu/~wdl225/work/?p=548)
+* [Gal GoGoAm](http://itp.nyu.edu/~gs1754/blog/2013/05/nature-of-code-final-project-final/)
