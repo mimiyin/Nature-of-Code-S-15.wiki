@@ -12,9 +12,24 @@ Link below to your final project proposal.  It's up to you to best present your 
 
 ### April 6th
 - Collect ideas, sources of inspirations. Prepare questions for the class to help you narrow your focus.
+- Joanna
+- Joseph
+- Karthik
+- Chrisanthy
+- Sehwan
+- Edson
+- Tigran
 
 ### April 13th
 - Prepare early explorations of your idea in code. Prepare questions for the class to ask for feedback on what you've done.
+
+- AV
+- Craig
+- Gabriel
+- Sergio
+- Cici
+- Song
+- Oryan
 
 ### Some final projects from last year to reference
 
