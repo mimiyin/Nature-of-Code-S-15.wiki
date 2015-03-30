@@ -7,6 +7,7 @@ The final project should be a creative project that *builds off* of or *is inspi
 Link below to your final project proposal.  It's up to you to best present your idea, but at a minimum you should include:
 
 * Title and short paragraph description
+* Concepts from the course you would like to work with
 * Visual documentation -- drawings, videos, images, code sketches, etc
 * Links to inspiration and source material
 
