@@ -19,7 +19,7 @@ Collect ideas, sources of inspirations. Prepare questions for the class to help 
 - Karthik
 - Chrisanthy
 - Sehwan
-- Edson
+- Edson [Black Beach] (https://medium.com/@edsonsoares/final-proposals-6ed28092e24c)
 - Tigran
 
 ### April 13th
