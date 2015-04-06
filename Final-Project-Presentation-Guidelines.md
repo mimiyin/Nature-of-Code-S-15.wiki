@@ -17,7 +17,7 @@ Collect ideas, sources of inspirations. Prepare questions for the class to help 
 - Joanna
 - Joseph
 - Karthik
-- Chrisanthy
+- Chrisanthy [Fractal Paintings] (http://alilsegue.net/2015/04/06/noc-final-idea-proposal/)
 - Sehwan
 - Edson [Black Beach] (https://medium.com/@edsonsoares/final-proposals-6ed28092e24c)
 - Tigran
