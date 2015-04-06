@@ -14,7 +14,7 @@ Link below to your final project proposal.  It's up to you to best present your 
 ### April 6th
 Collect ideas, sources of inspirations. Prepare questions for the class to help you narrow your focus.
 
-- Joanna
+- Joanna [L-Systems and recursion: 3D modeling](http://www.iamjoanna.com/blog/?p=342)
 - Joseph
 - Karthik
 - Chrisanthy [Fractal Paintings] (http://alilsegue.net/2015/04/06/noc-final-idea-proposal/)
