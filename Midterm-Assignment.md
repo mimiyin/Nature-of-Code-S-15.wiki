@@ -31,7 +31,7 @@ Post a link to your project documentation below:
    * Joseph Mango
    * Sergio [Sea Predator] (http://itp.smorad.com/2015/03/nature-of-code-midterm-sea-predator/)
    * Sehwan [blossom] (http://thinkingclay.com/index.php/midterm_-blossom/)
-   * Oryan
+   * Oryan [heartbeat / House of crds] (http://oryan1.com/heartbeat/)
    * [Song] (http://www.songhitp.com/?p=572)
    * Nick
    * CiCi [Midterm](http://www.liuchangitp.com/nature-of-code-midterm/)
