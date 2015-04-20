@@ -4,12 +4,43 @@ Your final project is a four week assignment to be completed in two stages (prop
 
 The final project should be a creative project that *builds off* of or *is inspired by* the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming
 
+Link below to your final project presentation.
+
+* Title
+* Short description
+   * Who's it for? What's it for?
+   * What's the context? (e.g. gallery, personal laptop, on your phone on the subway)
+* Technical stuff
+   * How does it work?
+   * Concepts from the course you worked with.
+* Demo
+   * Demo the code, show your tangible object, depending on the medium of your project.
+   * Visual documentation -- drawings, videos, images, code sketches, etc
+   * Links to inspiration and source material
+* Future directions?
+
+- AV
+- Craig
+- Gabriel
+- Sergio
+- Cici
+- Song
+- Oryan
+- Joanna 
+- Joseph
+- Karthik
+- Chrisanthy 
+- Sehwan
+- Edson 
+- Tigran
+
 Link below to your final project proposal.  It's up to you to best present your idea, but at a minimum you should include:
 
 * Title and short paragraph description
 * Concepts from the course you would like to work with
 * Visual documentation -- drawings, videos, images, code sketches, etc
 * Links to inspiration and source material
+* Questions and open issues
 
 ### April 6th
 Collect ideas, sources of inspirations. Prepare questions for the class to help you narrow your focus.
