@@ -19,6 +19,7 @@ Link below to your final project presentation.
    * Links to inspiration and source material
 * Future directions?
 
+### Post your links!
 - AV
 - Craig
 - Gabriel
