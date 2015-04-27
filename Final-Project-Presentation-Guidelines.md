@@ -63,7 +63,7 @@ Prepare early explorations of your idea in code. Prepare questions for the class
 - Sergio
 - Cici
 - Song
-- Oryan
+- Oryan [Genetic algorithm] (http://oryan1.com/ga/)
 
 ### Some final projects from last year to reference
 
