@@ -27,7 +27,7 @@ Link below to your final project presentation.
 - Cici
 - Song
 - Oryan
-- Joanna 
+- Joanna[Triangulation](http://www.iamjoanna.com/blog/?p=411) 
 - Joseph
 - Karthik
 - Chrisanthy 
