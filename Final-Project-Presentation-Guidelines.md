@@ -26,7 +26,7 @@ Link below to your final project presentation.
 - Sergio
 - Cici
 - Song
-- Oryan
+- Oryan [Sun learning Solar Armor] (http://oryan1.com/sun-learning-armor/)
 - Joanna[Triangulation](http://www.iamjoanna.com/blog/?p=411) 
 - Joseph
 - Karthik
