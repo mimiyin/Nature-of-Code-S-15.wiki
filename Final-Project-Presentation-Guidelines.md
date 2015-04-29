@@ -25,7 +25,7 @@ Link below to your final project presentation.
 - Gabriel
 - Sergio
 - Cici
-- Song
+- Song [Hueman] (http://www.songhitp.com/?p=624)
 - Oryan [Sun learning Solar Armor] (http://oryan1.com/sun-learning-armor/)
 - Joanna[Triangulation](http://www.iamjoanna.com/blog/?p=411) 
 - Joseph
