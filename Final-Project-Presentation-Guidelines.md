@@ -23,8 +23,7 @@ Link below to your final project presentation.
 - AV
 - Craig
 - Gabriel
-- Sergio
-- Cici
+- Sergio&Cici [Digital Aquarium] (http://www.liuchangitp.com/digital-creature_nature-of-code-final/)
 - Song [Hueman] (http://www.songhitp.com/?p=624)
 - Oryan [Sun learning Solar Armor] (http://oryan1.com/sun-learning-armor/)
 - Joanna[Triangulation](http://www.iamjoanna.com/blog/?p=411) 
