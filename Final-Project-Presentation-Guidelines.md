@@ -22,14 +22,14 @@ Link below to your final project presentation.
 ### Post your links!
 - AV
 - Craig
-- Gabriel
+- Gabriel 
 - Sergio&Cici [Digital Aquarium] (http://www.liuchangitp.com/digital-creature_nature-of-code-final/)
 - Song [Hueman] (http://www.songhitp.com/?p=624)
 - Oryan [Sun learning Solar Armor] (http://oryan1.com/sun-learning-armor/)
 - Joanna[Triangulation](http://www.iamjoanna.com/blog/?p=411) 
 - Joseph [Virtual Clay](http://jmangoitp.com/nature-of-code-final/)
 - Karthik
-- Chrisanthy 
+- Chrisanthy [Fractal Painting] (http://alilsegue.net/2015/05/02/fractal-painting/)
 - Sehwan
 - Edson 
 - Tigran
