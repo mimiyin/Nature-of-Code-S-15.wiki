@@ -31,7 +31,7 @@ Link below to your final project presentation.
 - Karthik
 - Chrisanthy [Fractal Painting] (http://alilsegue.net/2015/05/02/fractal-painting/)
 - Sehwan
-- Edson 
+- Edson [Black Beach](https://medium.com/@edsonsoares/black-beach-f83e6e659d5e)
 - Tigran
 
 Link below to your final project proposal.  It's up to you to best present your idea, but at a minimum you should include:
