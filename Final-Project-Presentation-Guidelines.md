@@ -20,7 +20,7 @@ Link below to your final project presentation.
 * Future directions?
 
 ### Post your links!
-- AV
+- AV [Particle Equalizer](http://kimsehyun.kr/#NOC_W06)
 - Craig
 - Gabriel 
 - Sergio&Cici [Digital Aquarium] (http://www.liuchangitp.com/digital-creature_nature-of-code-final/)
