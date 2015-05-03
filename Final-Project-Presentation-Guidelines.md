@@ -21,7 +21,7 @@ Link below to your final project presentation.
 
 ### Post your links!
 - AV [Particle Equalizer](http://kimsehyun.kr/#NOC_W06)
-- Craig
+- Craig [Flocking] (https://vimeo.com/126730133)
 - Gabriel 
 - Sergio&Cici [Digital Aquarium] (http://www.liuchangitp.com/digital-creature_nature-of-code-final/)
 - Song [Hueman] (http://www.songhitp.com/?p=624)
