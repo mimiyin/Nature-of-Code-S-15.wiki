@@ -28,7 +28,7 @@ Link below to your final project presentation.
 - Oryan [Sun learning Solar Armor] (http://oryan1.com/sun-learning-armor/)
 - Joanna[Triangulation](http://www.iamjoanna.com/blog/?p=411) 
 - Joseph [Virtual Clay](http://jmangoitp.com/nature-of-code-final/)
-- Karthik
+- Karthik [Visualizing NoC](http://www.karthikpatanjali.com/blogs/2015/5/11/visualizing-nature-of-code)
 - Chrisanthy [Fractal Painting] (http://alilsegue.net/2015/05/02/fractal-painting/)
 - Sehwan
 - Edson [Black Beach](https://medium.com/@edsonsoares/black-beach-f83e6e659d5e)
